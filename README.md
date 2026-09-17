@@ -68,8 +68,6 @@ Detected: 3    Runtime: 16.9ms
 
 ![Demo result 3D viewer](ScreenCapture_2026-05-15-22-02-26.png)
 
-![Demo result alternate view](ScreenCapture_2026-05-15-22-02-34.png)
-
 ---
 
 ### Real KITTI Data: 2011_09_26_drive_0001, Frame 1
