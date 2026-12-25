@@ -1,4 +1,4 @@
-# Day 1: LiDAR Obstacle Detection Pipeline
+# LiDAR Obstacle Detection Pipeline
 
 **Vamshikrishna Gadde | MS Robotics and Autonomous Systems, ASU, Dec 2026**
 
